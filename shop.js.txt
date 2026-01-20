@@ -1,0 +1,61 @@
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function saveCart() {
+    localStorage.setItem("cart", JSON.stringify(cart));
+}
+
+function addToCart(name, price) {
+    cart.push({ name, price });
+    saveCart();
+    alert("Produkt bol pridaný do košíka.");
+}
+
+function loadCart() {
+    const list = document.getElementById("cart-items");
+    const totalEl = document.getElementById("total");
+    if (!list || !totalEl) return;
+
+    list.innerHTML = "";
+    let sum = 0;
+
+    cart.forEach((item, index) => {
+        const li = document.createElement("li");
+        const left = document.createElement("span");
+        const right = document.createElement("span");
+
+        left.textContent = `${item.name}`;
+        right.innerHTML = `${item.price} € &nbsp; <span class="remove" onclick="removeItem(${index})">x</span>`;
+
+        li.appendChild(left);
+        li.appendChild(right);
+        list.appendChild(li);
+
+        sum += item.price;
+    });
+
+    totalEl.textContent = sum.toFixed(2);
+}
+
+function removeItem(index) {
+    cart.splice(index, 1);
+    saveCart();
+    loadCart();
+}
+
+function clearCart() {
+    if (!confirm("Naozaj chceš vyprázdniť košík?")) return;
+    cart = [];
+    saveCart();
+    loadCart();
+}
+
+function fakeCheckout() {
+    if (cart.length === 0) {
+        alert("Košík je prázdny.");
+        return;
+    }
+    alert("Toto je len ukážka – v reálnej verzii by tu bol formulár na objednávku.");
+}
+
+// načítaj košík na stránke košíka
+document.addEventListener("DOMContentLoaded", loadCart);

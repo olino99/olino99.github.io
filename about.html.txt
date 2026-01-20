@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>O nás – Použité kopačky</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Použité kopačky</div>
+    <nav>
+        <a href="index.html">Domov</a>
+        <a href="products.html">Produkty</a>
+        <a href="cart.html">Košík</a>
+        <a href="about.html" class="active">O nás</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h1>O nás</h1>
+</section>
+
+<section class="about">
+    <h2>Kto sme?</h2>
+    <p>Sme malý projekt zameraný na predaj kvalitných použitých kopačiek. Veríme, že dobrá výbava nemusí stáť stovky eur.</p>
+
+    <h2>Ako to funguje?</h2>
+    <ul>
+        <li>Každý pár kopačiek skontrolujeme a vyčistíme.</li>
+        <li>Popíšeme reálny stav a veľkosť.</li>
+        <li>Predávame len modely, ktoré sú stále vhodné na hru.</li>
+    </ul>
+
+    <h2>Kontakt</h2>
+    <p>Email: info@pouzite-kopacky.sk (len príklad)</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Použité kopačky</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Produkty – Použité kopačky</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Použité kopačky</div>
+    <nav>
+        <a href="index.html">Domov</a>
+        <a href="products.html" class="active">Produkty</a>
+        <a href="cart.html">Košík</a>
+        <a href="about.html">O nás</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h1>Naša ponuka</h1>
+    <p>Vyber si kopačky podľa značky a veľkosti.</p>
+</section>
+
+<section class="products">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/250x180?text=Nike+Mercurial" alt="Nike Mercurial">
+        <h3>Nike Mercurial</h3>
+        <p>Veľkosť: 42</p>
+        <p>Stav: veľmi dobrý</p>
+        <p class="price">35 €</p>
+        <button onclick="addToCart('Nike Mercurial (42)', 35)">Pridať do košíka</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/250x180?text=Adidas+Predator" alt="Adidas Predator">
+        <h3>Adidas Predator</h3>
+        <p>Veľkosť: 43</p>
+        <p>Stav: dobrý</p>
+        <p class="price">40 €</p>
+        <button onclick="addToCart('Adidas Predator (43)', 40)">Pridať do košíka</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/250x180?text=Puma+Ultra" alt="Puma Ultra">
+        <h3>Puma Ultra</h3>
+        <p>Veľkosť: 41</p>
+        <p>Stav: veľmi dobrý</p>
+        <p class="price">28 €</p>
+        <button onclick="addToCart('Puma Ultra (41)', 28)">Pridať do košíka</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/250x180?text=Nike+Tiempo" alt="Nike Tiempo">
+        <h3>Nike Tiempo</h3>
+        <p>Veľkosť: 44</p>
+        <p>Stav: dobrý</p>
+        <p class="price">30 €</p>
+        <button onclick="addToCart('Nike Tiempo (44)', 30)">Pridať do košíka</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Použité kopačky</p>
+</footer>
+
+<script src="shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Použité kopačky – Domov</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Použité kopačky</div>
+    <nav>
+        <a href="index.html">Domov</a>
+        <a href="products.html">Produkty</a>
+        <a href="cart.html">Košík</a>
+        <a href="about.html">O nás</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Použité kopačky vo výbornej kondícii</h1>
+        <p>Šetri peniaze a hraj vo veľkom štýle. Vyber si z našej ponuky overených kopačiek.</p>
+        <a class="btn" href="products.html">Pozrieť ponuku</a>
+    </div>
+</section>
+
+<section class="info">
+    <h2>Prečo nakupovať u nás?</h2>
+    <div class="info-grid">
+        <div>
+            <h3>Overená kvalita</h3>
+            <p>Každý pár je skontrolovaný, vyčistený a pripravený na ďalší zápas.</p>
+        </div>
+        <div>
+            <h3>Výhodné ceny</h3>
+            <p>Ušetri oproti novým modelom a získaj top značky za zlomok ceny.</p>
+        </div>
+        <div>
+            <h3>Rýchly výber</h3>
+            <p>Prehľadná ponuka podľa veľkosti a značky, aby si nestrácal čas.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Použité kopačky</p>
+</footer>
+
+</body>
+</html>

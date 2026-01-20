@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Košík – Použité kopačky</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Použité kopačky</div>
+    <nav>
+        <a href="index.html">Domov</a>
+        <a href="products.html">Produkty</a>
+        <a href="cart.html" class="active">Košík</a>
+        <a href="about.html">O nás</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h1>Tvoj košík</h1>
+</section>
+
+<section class="cart">
+    <ul id="cart-items" class="cart-list"></ul>
+    <p class="total">Spolu: <span id="total">0</span> €</p>
+
+    <div class="cart-actions">
+        <button class="btn secondary" onclick="clearCart()">Vyprázdniť košík</button>
+        <button class="btn primary" onclick="fakeCheckout()">Dokončiť objednávku</button>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Použité kopačky</p>
+</footer>
+
+<script src="shop.js"></script>
+</body>
+</html>
